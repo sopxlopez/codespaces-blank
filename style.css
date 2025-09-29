@@ -1,0 +1,90 @@
+
+body {
+    text-align: center;
+    background-color: #f5f5f5;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.heading {
+    color: #ce2029;
+    font-size: 75px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+img {
+    border-top: 100cm;
+    border-bottom: 100cm;
+    border-left: 100cm;
+    border-right: 100cm;
+    border-color:#ce2029;
+
+}
+
+.sub {
+    color: #ce2029;
+    font-size: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.red {
+    color: #ce2029;
+    font-size: 55px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bolder;
+    background-color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+    
+
+.read {
+    font-size: larger;
+    font-weight: 5px;
+}
+
+.hotdog {
+    align-items: center;
+    background-color: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 10px;
+    margin:10px;
+}
+
+ .burger {
+    align-items: center;
+    background-color: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.beef {
+    align-items: center;
+    background-color: white;
+    width: 500px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.sides {
+    justify-items: center;
+    background-color: white;
+    width: 500px;
+    padding-inline-start: 25px;
+
+    border-radius: 10px;
+} 
+
+
+#menu{
+   margin:0 auto; 
+   width: max-content;
+
+}
+
+#button {
+    color: #ce2029;
+}
